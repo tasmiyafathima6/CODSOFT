@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Tasmiya Fathima — Portfolio</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Header / Nav -->
+  <header>
+    <div class="container nav">
+      <a href="#home" class="brand" aria-label="Go to Home">
+        <span class="logo">SF</span>
+        <span>My Portfolio</span>
+      </a>
+      <nav aria-label="Primary">
+        <button class="menu-toggle" aria-expanded="false" aria-controls="nav-list" aria-label="Toggle navigation menu">☰</button>
+        <ul id="nav-list">
+          <li><a href="#home" class="active">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#resume">Resume</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero / Home -->
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-card">
+        <span class="chip">Available for internships</span>
+        <h1>Hi, I'm <span class="highlight">TASMIYA FATHIMA</span><br/>Engineering Student</h1>
+        <p class="lead">I craft clean, responsive websites with HTML, CSS, Java, and C++. Passionate about data analytics and building impactful projects.</p>
+        <div class="hero-cta">
+          <a class="btn btn-primary" href="#projects">See Projects</a>
+          <a class="btn btn-ghost" href="#contact">Contact Me</a>
+        </div>
+      </div>
+      <!-- Profile Picture -->
+      <div class="hero-image">
+        <img src="tasmiya.jpg" alt="Tasmiya Fathima profile picture">
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about">
+    <div class="container">
+      <div class="section-head">
+        <h2>About Me</h2>
+      </div>
+      <div class="card pad about-card">
+        <div class="about-text">
+          <h3>Tasmiya Fathima</h3>
+          <p>
+            I am a dedicated engineering student with a strong foundation in <b>Java, C++, and data analytics</b>.  
+            My expertise includes effective data manipulation and statistical analysis.  
+            I have developed projects related to <b>online food ordering</b> and <b>airline reservations</b>.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section id="skills">
+    <div class="container">
+      <div class="section-head">
+        <h2>Skills</h2>
+      </div>
+      <div class="grid skills-grid">
+        <div class="skill"><strong>Programming Languages:</strong> Java, C++, HTML, SQL</div>
+        <div class="skill"><strong>Soft Skills:</strong> Time Management, Effective Communication, Critical Thinking</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section id="projects">
+    <div class="container">
+      <div class="section-head">
+        <h2>Projects</h2>
+      </div>
+      <div class="grid projects">
+        <article class="card pad project">
+          <div class="meta"><strong>Online Food Ordering System</strong> <span class="chip">11/2024 - 12/2024</span></div>
+          <p>
+            Developed a robust online food ordering system using React for frontend, Node.js for backend, and PostgreSQL for database management.  
+            Integrated secure payment system with Stripe and implemented real-time order tracking with WebSocket.
+          </p>
+        </article>
+        <article class="card pad project">
+          <div class="meta"><strong>Airline Reservation Management System</strong> <span class="chip">03/2024 - 05/2024</span></div>
+          <p>
+            Developed an Airline Reservation Management System using SQL for backend and PHP for frontend.  
+            Facilitated easy customer data management through a Database Management System.
+          </p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Resume Section -->
+  <section id="resume">
+    <div class="container">
+      <div class="section-head">
+        <h2>Resume</h2>
+      </div>
+      <div class="card pad resume-card">
+        <p>You can view or download my resume below:</p>
+        <div class="resume-buttons">
+          <a href="resume.pdf" target="_blank" class="btn btn-primary">View Resume</a>
+          <a href="resume.pdf" download class="btn btn-ghost">Download Resume</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="contact">
+    <div class="container">
+      <div class="section-head">
+        <h2>Contact</h2>
+      </div>
+      <div class="card pad">
+        <p><strong>Name:</strong> Tasmiya Fathima</p>
+        <p><strong>Email:</strong> <a href="mailto:tauheedtasmiya@gmail.com">tauheedtasmiya@gmail.com</a></p>
+        <p><strong>Mobile:</strong> 8050459729 </p>
+        <p><strong>LinkedIn:</strong> <a href="https://www.linkedin.com/in/tasmiya-fathima-1b763b304?utm_source=share&utm_campaign=share_via&utm_content=profile&utm_medium=android_app" target="_blank">linkedin.com/in/tasmiya-fathima-1b763b304</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container foot">
+      <span>© <span id="year"></span> Tasmiya Fathima</span>
+      <a href="#home" class="chip">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <button id="toTop" class="btn btn-ghost" aria-label="Back to top">↑</button>
+
+  <script src="script.js"></script>
+</body>
+</html>
